@@ -3,7 +3,7 @@ body{
 
 }
 .fond {
-    background: url("clip valo/logo.jpg");
+    background: url("logo.jpg");
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
