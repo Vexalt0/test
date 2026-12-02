@@ -1,0 +1,161 @@
+body{
+    background-color: white;
+
+}
+.fond {
+    background: url("clip valo/logo.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    min-height: 100vh;
+}
+h1{
+    text-align: center;
+    color: white;
+}
+h2{
+    text-align: center;
+    color: black;
+}
+a{
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+}
+.lien{
+    text-align: left;
+    color: blue;
+}
+.boutons {
+    display: flex;
+    width: 100%;             /* Prend toute la largeur de la page */
+    justify-content: space-around; /* Place le centre des boutons à 1/4 et 3/4 */
+    align-items: center;
+    margin-top: 30px;        /* Espacement au-dessus des boutons */
+}
+.conteneur-centre {
+    display: flex;
+    justify-content: content-center; /* Centre le bouton horizontalement */
+    justify-content: center;
+    margin: 20px 0; /* Ajoute un petit espace au-dessus et en-dessous */
+  }
+.btn {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.2s, transform 0.1s;
+  }
+
+  .btn:hover {
+    background-color:white;
+    color: black;
+  }
+
+  .btn:active {
+    transform: scale(0.98);
+  }
+  .fleche {
+    position: fixed;
+  bottom: 5px;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  margin: 0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Style du header */
+.site-header {
+    display: flex;
+    justify-content: flex-start; /* Aligne tout à gauche (côte à côte) */
+    gap: 25px; /* Ajoute un espace propre entre "MonSite" et le début du menu */
+    align-items: center;
+    background-color: #1e293b;
+    padding: 15px 40px;
+    color: white;
+}
+
+/* Style du logo */
+.logo a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Style de la liste du menu */
+/* Rendre le positionnement relatif pour que le menu déroulant se cale sous son bouton */
+.navigation ul {
+  text-align: center;
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.navigation li.dropdown {
+    position: relative;
+}
+
+/* Style du sous-menu (le rectangle qui apparaît) */
+.navigation .dropdown-menu {
+    display: none; /* Caché par défaut */
+    position: absolute;
+    top: 100%; /* S'affiche juste en dessous du bouton parent */
+    left: 0;
+    background-color: #1e293b; /* Même couleur que le header */
+    min-width: 150px; /* Largeur minimale du rectangle */
+    flex-direction: column; /* Empile les sous-catégories verticalement */
+    gap: 0;
+    padding: 10px 0;
+    border-radius: 0 0 5px 5px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Style des liens à l'intérieur du rectangle */
+.navigation .dropdown-menu li {
+    width: 100%;
+}
+
+.navigation .dropdown-menu a {
+    display: block;
+    padding: 8px 15px;
+    font-size: 14px;
+    color: #cbd5e1;
+    white-space: nowrap;
+}
+
+.navigation .dropdown-menu a:hover {
+    background-color: #334155; /* Légère surbrillance au survol de l'option */
+    color: #ffffff;
+}
+
+/* Afficher le rectangle quand la souris passe sur le bouton parent */
+.navigation li.dropdown:hover .dropdown-menu {
+    display: flex;
+}
+
+a.color,
+a.color:link,
+a.color:visited {
+  color: red; /* Couleur souhaitée avant et après clic */
+}
+
+a.color:hover,
+a.color:focus {
+  color: red; /* Optionnel : survol ou focus */
+}
